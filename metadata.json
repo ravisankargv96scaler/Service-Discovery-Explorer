@@ -1,0 +1,5 @@
+{
+  "name": "26a-Service Discovery Explorer",
+  "description": "An interactive educational tool visualizing how microservices find each other using Service Registries, Load Balancers, and Health Checks.",
+  "requestFramePermissions": []
+}
